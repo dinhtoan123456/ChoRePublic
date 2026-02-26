@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Intern IOT\\ChoRe\\backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{667C0CCD-6845-4DC2-B042-A3F83057AF7F}|ChoRe\\ChoRe.csproj|d:\\intern iot\\chore\\backend\\chore\\migrations\\20260207041448_updatedb20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{667C0CCD-6845-4DC2-B042-A3F83057AF7F}|ChoRe\\ChoRe.csproj|solutionrelative:chore\\migrations\\20260207041448_updatedb20.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{667C0CCD-6845-4DC2-B042-A3F83057AF7F}|ChoRe\\ChoRe.csproj|d:\\intern iot\\chore\\backend\\chore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{667C0CCD-6845-4DC2-B042-A3F83057AF7F}|ChoRe\\ChoRe.csproj|solutionrelative:chore\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "20260207041448_UpdateDB20.cs",
+              "DocumentMoniker": "D:\\Intern IOT\\ChoRe\\backend\\ChoRe\\Migrations\\20260207041448_UpdateDB20.cs",
+              "RelativeDocumentMoniker": "ChoRe\\Migrations\\20260207041448_UpdateDB20.cs",
+              "ToolTip": "D:\\Intern IOT\\ChoRe\\backend\\ChoRe\\Migrations\\20260207041448_UpdateDB20.cs",
+              "RelativeToolTip": "ChoRe\\Migrations\\20260207041448_UpdateDB20.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T04:14:49.29Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Intern IOT\\ChoRe\\backend\\ChoRe\\appsettings.json",
+              "RelativeDocumentMoniker": "ChoRe\\appsettings.json",
+              "ToolTip": "D:\\Intern IOT\\ChoRe\\backend\\ChoRe\\appsettings.json",
+              "RelativeToolTip": "ChoRe\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-02-07T04:13:48.567Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
